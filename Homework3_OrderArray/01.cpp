@@ -15,7 +15,7 @@ int nElement = 20;
 int find(int searchKey) {
     int lowerBound = 0;
     int upperBound = nElement - 1;
-    int curIn;
+    int curIn; 
 
     while (true) {
         curIn = (lowerBound + upperBound) / 2;
